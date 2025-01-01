@@ -5,5 +5,12 @@ After the basic installation according the [README.md](https://github.com/weinga
 ## Setup brokersettings-Thing
 
 The thing **brokersettings** is used to provide further configuration information for the service like a favorite list in the start view, the subscription list for email addresses and short-links. Find here a template for a brokersettings thing: [Thing-brokersettings](./Thing-brokersettings)
+
 # Useful Thing-Templates
+
+# Useful Web-Apps
+[usertools-site.zip](https://github.com/user-attachments/files/18285951/usertools-site.zip) This small web-app allows the user subscribe an email address to a topic of a thing and to request a password-reset.
+
+
+
 
