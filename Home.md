@@ -7,7 +7,7 @@ After the basic installation according the [README.md](https://github.com/weinga
 The thing **brokersettings** is used to provide further configuration information for the service like a favorite list in the start view, the subscription list for email addresses and short-links. Find here a template for a brokersettings thing: [Thing-brokersettings](./Thing-brokersettings)
 
 # Useful Thing-Templates
-
+[brokersettings](./Thing-brokersettings) This thing is used to provide further functionality and configuration for the iot-broker service.
 [iotvar](./Thing-iotvar) Provides a generic service to read and write arbitrary variables via http, websocket and email (read only).
 
 # Useful Web-Apps
