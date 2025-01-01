@@ -4,6 +4,6 @@ After the basic installation according the [README.md](https://github.com/weinga
 
 ## Setup brokersettings-Thing
 
-The thing **brokersetting** is used to provide further configuration information for the service like a favorite list in the start view, the subscription list for email addresses and short-links. Find here a template for a brokersettings thing: [Thing-brokersettings](./Thing-brokersettings)
+The thing **brokersettings** is used to provide further configuration information for the service like a favorite list in the start view, the subscription list for email addresses and short-links. Find here a template for a brokersettings thing: [Thing-brokersettings](./Thing-brokersettings)
 # Useful Thing-Templates
 
